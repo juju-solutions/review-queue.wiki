@@ -1,1 +1,5 @@
-Submit to the queue
+To start, make sure you've pushed the latest charm to the [charm store](https://jujucharms.com/docs/devel/authors-charm-store) using the new [charm push method](https://jujucharms.com/docs/devel/authors-charm-store#pushing-to-the-store. Ingestion and bazaar/launchpad branches no longer work. Once you push your charm to the store, make sure you've [published it to the stable channel](https://jujucharms.com/docs/devel/authors-charm-store#publishing-to-channels). Finally, you will need to make sure you've [granted the stable channel](https://jujucharms.com/docs/devel/authors-charm-store#sharing-charms-and-bundles) to everyone.
+
+Go to the [Request a new Review](http://review.juju.solutions/reviews/new) and enter the entity URL. This should resemble something like `~USER/CHARM-VERSION` where `VERSION` is a numerical value returned during `charm push`.
+
+Finally, leave a comment on the review page with a link to your LaunchPad bug from the previous review queue. This will allow us to adjust and re-place you at the appropriate spot in the queue.
